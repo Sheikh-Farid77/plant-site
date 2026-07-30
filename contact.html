@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="B-Oasis" />
+    <meta name="keyword" content="crop, pest, about" />
+    <title>B-Oasis</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="./bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css"
+    />
+  </head>
+  <body>
+    <!-- Nav bar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container">
+        <a class="navbar-brand" href="./index.html">B-Oasis</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav m-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="./index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./products.html">Product</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Nav End -->
+    <!-- Hero section -->
+    <div class="container mt-5 fw-bold text-center bg-image p-5">
+      <h1 class="fw-bold fs-1">Blooming Oasis Website</h1>
+      <p>Find Your Perfect Plant Complaint Today</p>
+      <a href="#qry" class="btn btn-success">Contact</a>
+    </div>
+    <!-- Hero section End -->
+    <main class="container">
+      <section class="container mt-5">
+        <div class="row justify-content-center align-content-center gap-3">
+          <div class="col-sm-4 card">
+            <h3>Direct Chat Support</h3>
+            <p>How can i help you?</p>
+            <textarea name="" id="" rows="5" cols="5">Write message</textarea>
+            <button class="btn btn-success mt-3">Send Message</button>
+          </div>
+          <div class="col-sm-4 card">
+            <h3>Contact Form and E-mail</h3>
+            <form id="form" class="row g-3 needs-validation" novalidate>
+              <input
+                type="text"
+                class="form-control"
+                id="name"
+                value=""
+                placeholder="Name"
+                required
+              />
+              <input
+                type="email"
+                class="form-control"
+                id="email"
+                value=""
+                placeholder="E-mail"
+                required
+              />
+              <input
+                type="number"
+                class="form-control"
+                id="phone"
+                value=""
+                placeholder="Tel"
+                required
+              />
+              <button class="btn btn-primary" type="submit">Submit form</button>
+            </form>
+          </div>
+          <div class="col-sm-4 card">
+            <h3>Social Media Links</h3>
+            <a href="http://www.facebook.com">Facebook</a>
+            <a href="http://www.facebook.com">Twitter</a>
+            <a href="http://www.facebook.com">Instagram</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="text-center bg-success p-2 text-white">
+        &copy;2026 | All rights reserved | Plant Store
+      </div>
+    </footer>
+
+    <!-- script added -->
+    <script src="./bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+    <script src="./bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>

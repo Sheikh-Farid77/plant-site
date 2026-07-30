@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="B-Oasis" />
+    <meta name="keyword" content="crop, pest, about" />
+    <title>B-Oasis</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="./bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css"
+    />
+  </head>
+  <body>
+    <!-- Nav bar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container">
+        <a class="navbar-brand" href="./index.html">B-Oasis</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav m-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./products.html">Product</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Nav End -->
+    <!-- Hero section -->
+    <div class="container mt-5 fw-bold text-center bg-image p-5">
+      <h1 class="fw-bold fs-1">Blooming Oasis Website</h1>
+      <p>Find Your Perfect Plant Complaint Today</p>
+      <a href="#qry" class="btn btn-success">Make a Quiz</a>
+    </div>
+    <!-- Hero section End -->
+    <main>
+      <!-- Quiz section start -->
+      <section class="container text-center mt-5">
+        <h2 id="qry">Plant Matchmaker Quiz</h2>
+        <select id="sun" class="form-select mb-2">
+          <option value="" selected>Sunlight availability</option>
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="bright">Bright</option>
+        </select>
+
+        <select id="care" class="form-select mb-2">
+          <option value="" selected>Care level required</option>
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+        </select>
+
+        <select id="pet" class="form-select mb-2">
+          <option value="" selected>Pet-friendliness</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+        <button onclick="quizMaker()" class="btn btn-success">Submit</button>
+        <h4 id="result" class="mt-2 text-success"></h4>
+      </section>
+      <!-- Quiz section end -->
+
+      <!-- Home page start -->
+
+      <section class="container text-center mt-4">
+        <h1 class="fw-bold">Home page</h1>
+
+        <!-- Collage Image start -->
+        <h3 class="mt-3">Plant Photo Collage</h3>
+
+        <div class="card-group gap-2 mb-4">
+          <div class="" style="width: 18rem">
+            <img
+              src="./Images/premium_photo-1661962692059-55d5a4319814.avif"
+              class="card-img-top h-100"
+              alt="..."
+            />
+          </div>
+          <div class="" style="width: 18rem">
+            <img
+              src="./Images/premium_photo-1664299124175-e2c793325bfa.avif"
+              class="card-img-top h-100"
+              alt="..."
+            />
+          </div>
+          <div class="" style="width: 18rem">
+            <img
+              src="./Images/premium_photo-1664301623693-91af1d1c408b.avif"
+              class="card-img-top h-100"
+              alt="..."
+            />
+          </div>
+          <div class="" style="width: 18rem">
+            <img
+              src="./Images/premium_photo-1661962692059-55d5a4319814.avif"
+              class="card-img-top h-100"
+              alt="..."
+            />
+          </div>
+          <div class="" style="width: 18rem">
+            <img
+              src="./Images/premium_photo-1664299124175-e2c793325bfa.avif"
+              class="card-img-top h-100"
+              alt="..."
+            />
+          </div>
+          <div class="" style="width: 18rem">
+            <img
+              src="./Images/premium_photo-1664301623693-91af1d1c408b.avif"
+              class="card-img-top h-100"
+              alt="..."
+            />
+          </div>
+        </div>
+        <!-- Collage Image End -->
+
+        <h3 class="mt-3">Popular HousePlant</h3>
+        <div class="card-group gap-2 mt-3">
+          <div class="card" style="width: 18rem">
+            <img
+              src="./Images/premium_photo-1661962692059-55d5a4319814.avif"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Aloe Vera</h5>
+            </div>
+          </div>
+          <div class="card" style="width: 18rem">
+            <img
+              src="./Images/premium_photo-1664299124175-e2c793325bfa.avif"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Spider Plant</h5>
+            </div>
+          </div>
+          <div class="card" style="width: 18rem">
+            <img
+              src="./Images/premium_photo-1661962692059-55d5a4319814.avif"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Rose</h5>
+            </div>
+          </div>
+        </div>
+        <!-- curated plant start -->
+          <h3 class="mt-3">Curated Plant</h3>
+        <div class="card-group gap-2 mt-3">
+          <div class="card" style="width: 18rem">
+            <img
+              src="./Images/premium_photo-1661962692059-55d5a4319814.avif"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Beginner Plant</h5>
+            </div>
+          </div>
+          <div class="card" style="width: 18rem">
+            <img
+              src="./Images/premium_photo-1664299124175-e2c793325bfa.avif"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Air Purifying Plant</h5>
+            </div>
+          </div>
+          <div class="card" style="width: 18rem">
+            <img
+              src="./Images/premium_photo-1661962692059-55d5a4319814.avif"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Pet Friendly Plant</h5>
+            </div>
+          </div>
+        </div>
+        <!-- curated plant end -->
+
+        <div class="mt-5">
+          <h3>Plant Care Guide</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque asperiores, quisquam molestiae nihil ex culpa inventore aut facilis animi autem non nulla distinctio! Voluptatibus, odio porro ea dicta aut omnis velit temporibus recusandae expedita suscipit totam nesciunt similique dolor labore, asperiores ullam impedit eveniet? Soluta eaque quo corrupti enim consequatur?</p>
+        </div>
+         <div class="mt-5">
+          <h3>About Blooming Oasis</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque asperiores, quisquam molestiae nihil ex culpa inventore aut facilis animi autem non nulla distinctio! Voluptatibus, odio porro ea dicta aut omnis velit temporibus recusandae expedita suscipit totam nesciunt similique dolor labore, asperiores ullam impedit eveniet? Soluta eaque quo corrupti enim consequatur?</p>
+        </div>
+      </section>
+      <!-- Home page end -->
+    </main>
+
+    <footer>
+      <div class="text-center bg-success p-2 text-white">&copy;2026 | All rights reserved | Plant Store</div>
+    </footer>
+
+    <!-- script added -->
+    <script src="./bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+    <script src="./bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>

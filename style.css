@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bg-image{
+    background-image: url("./Images/premium_photo-1661962692059-55d5a4319814.avif");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.nav-link:hover{
+    background: green;
+    transform: scale(1.15);
+}
